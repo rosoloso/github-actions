@@ -1,0 +1,13 @@
+name: Second_Workflow
+on: push
+jobs:
+    hello-job:
+        runs-on: windows-latest
+        steps:
+            - name: "welcome"
+              run: echo "welcome to the Cody by Chandankumarvijay"
+    bye-job:
+        runs-on: windows-latest
+        steps:
+            - name: "Bye"
+              run: echo "bye bye to my code"
