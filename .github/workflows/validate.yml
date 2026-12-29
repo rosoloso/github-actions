@@ -6,7 +6,7 @@ jobs:
 
           steps:
           - name: get-repo-code
-            uses: actions/checkout@v20
+            uses: actions/checkoutv20
 
           - name: validate html file
             run: test -f index.html
